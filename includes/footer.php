@@ -1,7 +1,7 @@
 </main>
 
         <footer class="app-footer">
-            &copy; <?= date('Y') ?> FreshLaundry - Sistem Kasir Laundry
+            @Fresh Laundry - Sistem Kasir Laundry
         </footer>
 
     </div>

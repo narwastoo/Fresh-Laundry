@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1. Izinkan akses langsung ke file nyata yang ada (misal CSS, JS, Gambar, Font)
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+
+    # 2. Izinkan akses langsung ke direktori assets
+    RewriteCond %{REQUEST_URI} ^.*/assets/ [NC]
+    RewriteRule ^ - [L]
+
+    # 3. Arahkan semua request lainnya ke Front Controller MVC (index.php)
+    RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+</IfModule>

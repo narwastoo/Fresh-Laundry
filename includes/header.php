@@ -37,7 +37,7 @@ $menuItems = [
         'key'   => 'laporan',
         'label' => 'Laporan',
         'icon'  => 'list-ul',
-        'url'   => $baseUrl . '/laporan/verifikasi.php',
+        'url'   => $baseUrl . '/laporan/konfirmasi.php',
     ],
 ];
 
@@ -59,10 +59,10 @@ $cssVer  = is_file($cssPath) ? filemtime($cssPath) : time();
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= e($pageTitle) ?> | Fresh Laundry</title>
 
-    <!-- Google Fonts: Plus Jakarta Sans -->
+    <!-- Google Fonts: Sora -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Bootstrap & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -79,11 +79,11 @@ $cssVer  = is_file($cssPath) ? filemtime($cssPath) : time();
     <aside class="sidebar" id="sidebar">
         <a href="<?= e($baseUrl) ?>/dashboard.php" class="brand">
             <span class="brand-mark">
-                <i class="bi bi-basket2"></i>
+                <img src="<?= e($baseUrl) ?>/assets/images/FRESH%20LAUNDRY.png" alt="Fresh Laundry" class="brand-logo-img">
             </span>
             <span class="brand-text">
-                <strong>FRESH LAUNDRY</strong>
-                <small>Laundry POS</small>
+                <span class="brand-title-line">FRESH</span>
+                <span class="brand-title-line">LAUNDRY</span>
             </span>
         </a>
 

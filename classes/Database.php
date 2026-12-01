@@ -9,7 +9,7 @@ class Database
             $host = "localhost";
             $username = "root";
             $password = "";
-            $database = "laundrypos";
+            $database = "laundry_fresh";
 
             self::$connection = new mysqli($host, $username, $password, $database);
 
